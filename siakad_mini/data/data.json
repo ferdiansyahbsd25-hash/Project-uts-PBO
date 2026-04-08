@@ -1,0 +1,54 @@
+{
+    "mahasiswa": [
+        {
+            "type": "mahasiswa",
+            "id": "22BD001",
+            "nama": "putra viba",
+            "jurusan": "Bisnis",
+            "khs": [
+                {
+                    "kode": "I3456722",
+                    "nama": "Manajemen Perkantoran",
+                    "sks": "2",
+                    "nilai_huruf": "B"
+                }
+            ]
+        },
+        {
+            "type": "mahasiswa",
+            "id": "2289G54",
+            "nama": "Sumbul Telambunia",
+            "jurusan": "Teknik",
+            "khs": []
+        },
+        {
+            "type": "mahasiswa",
+            "id": "89H5237",
+            "nama": "Kevin Doni Putra",
+            "jurusan": "T",
+            "khs": []
+        },
+        {
+            "type": "mahasiswa",
+            "id": "9T34672",
+            "nama": "Junia Rutma Mawarsari",
+            "jurusan": "Kehutanan",
+            "khs": []
+        }
+    ],
+    "dosen": [],
+    "mata_kuliah": [
+        {
+            "kode": "I34789543",
+            "nama": "Kewarganegaraan",
+            "sks": "4",
+            "dosenPengampu": "Drs.surnadi,Str.bd"
+        },
+        {
+            "kode": "I3456722",
+            "nama": "Manajemen Perkantoran",
+            "sks": "2",
+            "dosenPengampu": "Doni Tri budi,Spd.Mpd"
+        }
+    ]
+}
